@@ -2,6 +2,7 @@ Managed cloud services have provided various ways to bring or create and develop
 
 **Cloud Migration is an Easy Option**
 Transferring of data from a particular data center or server to a cloud server involves a crucial stage. In this situation, it is not compulsory that the exact location of any server remains within the in-house premise of the same organization. Instead, it may locate externally or at any suitable distant place. Such situations take place in public cloud architecture. This is because; users do not know about the place, where their confidential information or data stores. 
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdhCi3ZbSc4oOz9571-DylTKcQ1BKLzG4_BHMMnVsUm1wssAs)
 
 In addition, it results in various controversies related to security of the storage of public cloud data and raises repeated questions from top-notch researchers of the IT sector and cloud analysts. Positively, cloud management and [Application Maintenance Services](www.intelligentmedia.io/services/application-maintenance) monitor cloud on a round a clock basis and incorporate the essential security related applications required for securing of the entire cloud environment. In this way, data migration takes place based on each important factor to avoid any loss experienced by a user based on leak of information or steal of data. 
